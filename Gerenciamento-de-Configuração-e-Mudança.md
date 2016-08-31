@@ -15,7 +15,7 @@ As entrega serão separados por baselines, que conterão os artefatos produzidos
 
 WBS - Sistema de Gerenciamento de Comandas
 
-[[https://github.com/impacta-es13-gcm-grupo04.github.io/ES_13 - Gestão de Configuração e Mudanças/WBS.jpg]]
+![WBS](https://impacta-es13-gcm-grupo04.github.io/ES_13 - Gestão de Configuração e Mudanças/WBS.jpg)
 
 ## Envolvidos
 
@@ -108,12 +108,12 @@ Nesta seção são descritos as convenções, termos e abreviações utilizadas 
 
 | Diretório | Conteúdo |
 | :-------------  | :-------------  |
-| .../Análise-do-Problema/ | Artefatos referentes ao Release 1 |
-| .../Modelagem-Processos-de-Negócio/ | Artefatos referentes ao Release 2 |
-| .../Projeto-do-Sistema/ | Artefatos referentes ao Release 3 |
-| .../Análise-de-Software/ | Artefatos referentes ao Release 4 |
-| .../Projeto-de-Software/ | Artefatos referentes ao Release 5 |
-| .../Implementação-de-Software/ | Artefatos referentes ao Release 6 |
+| [[.../Análise-do-Problema/|https://impacta-es13-gcm-grupo04.github.io/ES_13_-_Projeto_de_Curso/Release_1_-_Análise_do_Problema/]] | Artefatos referentes ao Release 1 |
+| [[.../Modelagem-Processos-de-Negócio/|https://impacta-es13-gcm-grupo04.github.io/ES_13_-_Projeto_de_Curso/]] | Artefatos referentes ao Release 2 |
+| [[.../Projeto-do-Sistema/|https://impacta-es13-gcm-grupo04.github.io/ES_13_-_Projeto_de_Curso/]] | Artefatos referentes ao Release 3 |
+| [[.../Análise-de-Software/|https://impacta-es13-gcm-grupo04.github.io/ES_13_-_Projeto_de_Curso/]] | Artefatos referentes ao Release 4 |
+| [[.../Projeto-de-Software/|https://impacta-es13-gcm-grupo04.github.io/ES_13_-_Projeto_de_Curso/]] | Artefatos referentes ao Release 5 |
+| [[.../Implementação-de-Software/|https://impacta-es13-gcm-grupo04.github.io/ES_13_-_Projeto_de_Curso/]] | Artefatos referentes ao Release 6 |
 
 # Gerenciamento de Configuração de Ambiente
 ***
