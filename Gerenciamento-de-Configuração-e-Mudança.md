@@ -66,9 +66,12 @@ Nesta seção são descritos as convenções, termos e abreviações utilizadas 
 
 | Diretório | Conteúdo |
 | :-------------  | :-------------  |
-| [.../Cronograma-do-Projeto/](https://impacta-es13-gcm-grupo04.github.io/Cronograma-do-Projeto/) | Cronograma do Projeto
-| [.../Caso-de-Testes/](https://impacta-es13-gcm-grupo04.github.io/Caso-de-Testes/) | Casos de Testes
-| [.../Requisitos/](https://impacta-es13-gcm-grupo04.github.io/Requisitos/) | Especificações de Requisitos
+| .../Análise-do-Problema/ | Artefatos referentes ao Release 1 |
+| .../Modelagem-Processos-de-Negócio/ | Artefatos referentes ao Release 2 |
+| .../Projeto-do-Sistema/ | Artefatos referentes ao Release 3 |
+| .../Análise-de-Software/ | Artefatos referentes ao Release 4 |
+| .../Projeto-de-Software/ | Artefatos referentes ao Release 5 |
+| .../Implementação-de-Software/ | Artefatos referentes ao Release 6 |
 
 # Gerenciamento de Configuração de Ambiente
 ***
