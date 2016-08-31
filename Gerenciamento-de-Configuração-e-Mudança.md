@@ -92,11 +92,23 @@ https://impacta-es13-gcm-grupo04.github.io/
 | Oracle Database | 12c | Bando de Dados |
 
 ## Ambiente de Desenvolvimento
-TODO
+| Ferramenta | Versão |
+| :-------------  | :-------------  |
+| Sistema Operacional | Windows 7 Professional (x64) |
+| Processador | Intel Core i5-4310, 2.60 GHz |
+| Memória RAM | 16GB |
 
 ## Ambiente de Homologação
-TODO
+| Ferramenta | Versão |
+| :-------------  | :-------------  |
+| Sistema Operacional | Windows 7 Professional (x64) |
+| Processador | Intel Core i5-4310, 2.60 GHz |
+| Memória RAM | 16GB |
 
 ## Ambiente de Produção
-TODO
+| Ferramenta | Versão |
+| :-------------  | :-------------  |
+| Sistema Operacional | Windows 7 |
+| Processador | Intel Core 2 Duo 2.4Ghz |
+| Memória RAM | 8GB |
 
