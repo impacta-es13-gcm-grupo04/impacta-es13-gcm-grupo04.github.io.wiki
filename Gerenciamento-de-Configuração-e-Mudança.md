@@ -10,14 +10,18 @@ Este documento descreve a organização, nomenclatura e regras para o versioname
 
 ## Descrição
 
-< Descrição textual>
-< EAP/WBS>
+Os envolvidos no projeto terão permissões distintas de acordo com o seu papel, que definirá quais artefatos ele terá acesso e permissão para alteração.
+As entrega serão separados por baselines, que conterão os artefatos produzidos separados por versões. Cada artefato será identificado pela sua identificação padrão, definida neste documento. Os artefatos serão armazenados e versionados no GitHub, cada artefato estará no diretório correspondente a sua baseline.
+
+WBS - Sistema de Gerenciamento de Comandas
+
+[[https://github.com/impacta-es13-gcm-grupo04.github.io/ES_13 - Gestão de Configuração e Mudanças/WBS.jpg]]
 
 ## Envolvidos
 
 | Envolvido | Papel | Permissões  |
 | :------------- |:-------------| :-----|
-| Gerente de Projetos | Gerenciar o projeto | Alterar plano de projeto, planejar atividades, alocar recursos, alterar planejamento;
+| Gerente de Projetos | Gerenciar o projeto | Alterar plano de projeto, planejar atividades, alocar recursos, alterar planejamento
 | Analista Funcional | Analisar e documentar as necessidades do cliente | Alterar documentos de especificação funcional
 | Analista Desenvolvedor |Analisar as especificações e transformar os requisitos em funcionalidades do sistema | Alterar código fonte, realizar teste unitários, alterar documentos de especificação técnica
 | Analista de Testes | Testar e validar as funcionalidades implantadas no sistema | Testar funcionalidades, alterar documentos de teste
@@ -34,9 +38,44 @@ Este documento descreve a organização, nomenclatura e regras para o versioname
 
 Nesta seção são descritos as convenções, termos e abreviações utilizadas neste documento.
 
-| Abreviação | Descrição |
+|Abreviações | Descrição |
 | :-------------  | :-------------  |
-| | |
+| DEP | Declaração do Escopo do Projeto |
+| DP | Declaração do Problema |
+| ACR | Análise das Causas Raízes |
+| US | Usuários e Stakeholders |
+| LR | Lista de Restrições |
+| FS | Fronteira Sistêmica |
+| LC | Lista de Características |
+| DB | Definição de Baselines |
+| DFD | DFD Essencial |
+| AE | Análise dos Eventos |
+| DPN | Descrição dos Processos de Negócio |
+| RN | Regras de Negócio |
+| MC | Modelo Conceitual |
+| ACV | Análise do Ciclo de Vida |
+| AS | Arquitetura do Sistema |
+| DS | Descrição dos Subsistemas |
+| DII | Descrição das Interfaces Internas |
+| XX | Descrição das Interfaces Externas  |
+| DCUS | Diagrama de Casos de Uso do Subsistema |
+| CUS | Realização dos Casos de Uso do Subsistema |
+| RSS | Requisitos de Software do Subsistema |
+| SCS | Storyboard para cada Caso de Uso |
+| DDS | Dicionário de Dados do Subsistema |
+| M | Mensagens |
+| A | Algoritmos |
+| PC | Projeto Conceitual do BD |
+| PL | Projeto Lógico do BD |
+| PF | Projeto Físico do BD |
+| DPI | Definição dos Padrões de Interface |
+| DI | Design das Interfaces |
+| PAPE | Padrões Aplicados ao Projeto com Estudo de Casos  |
+| PUAD | Padrões de Utilização do Ambiente de Desenvolvimento |
+| PC | Padrões de Codificação |
+| DCB | Definições para construção de Builds |
+| CF | Codificação |
+| BD | Banco de Dados |
 
 # Gerenciamento de Configuração
 ***
@@ -45,9 +84,12 @@ Nesta seção são descritos as convenções, termos e abreviações utilizadas 
 
 | Nome | Descrição | Padrão |
 | :-------------  | :-------------  | :-------------  |
-| Requisitos | Requisitos | REQ.1 |
-| Release 1 | | 0.X |
-| Release 2 | | 0.X |
+| Release 1 | Análise do Problema | 1.\<iteração\> |
+| Release 2 | Modelagem dos Processos de Negócio | 2.\<iteração\> |
+| Release 3 | Projeto do Sistema | 3.\<iteração\> |
+| Release 4 | Análise de Software | 4.\<iteração\> |
+| Release 5 | Projeto de Software | 5.\<iteração\> |
+| Release 6 | Implementação de Software | 6.\<iteração\> |
 
 ## Padrão de Identificação dos Itens de Configuração
 
