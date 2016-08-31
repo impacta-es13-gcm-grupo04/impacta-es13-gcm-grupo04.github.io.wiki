@@ -95,14 +95,42 @@ Nesta seção são descritos as convenções, termos e abreviações utilizadas 
 
 | Artefato | Padrão de Identificação |
 | :-------------  | :-------------  |
-| Cronograma do Projeto | CNXX - \<Título\> |
-| Especificação de Requisitos | ERXX - \<Título\> |
-| Casos de Uso | UCXX - \<Título\> |
-| Plano de Testes | PTXX - \<Título\> |
-| Casos de testes | CTXX - \<Título\> |
-| Manual de Instalação | MINXX - \<Título\> |
-| Manual de Implantação | MIMXX - \<Título\> |
-| Manual Operacional | MOXX - \<Título\> |
+| Declaração do Escopo do Projeto | DEPXX - \<Título\> |
+| Declaração do Problema | DPXX - \<Título\> | |
+| Análise das Causas Raízes | ACRXX - \<Título\> |
+| Usuários e Stakeholders | USXX - \<Título\> |
+| Lista de Restrições | LRXX - \<Título\> |
+| Fronteira Sistêmica | FSXX - \<Título\> |
+| Lista de Características | LCXX - \<Título\> |
+| Definição de Baselines | DBXX - \<Título\> |
+| DFD Essencial | DFDXX - \<Título\> |
+| Análise dos Eventos | AEXX - \<Título\> |
+| Descrição dos Processos de Negócio | DPNXX - \<Título\> |
+| BPMN | BPMXX - \<Título\> |
+| Regras de Negócio | RNXX - \<Título\> |
+| Modelo Conceitual | MCXX - \<Título\> |
+| Análise do Ciclo de Vida  | ACVXX - \<Título\> |
+| Arquitetura do Sistema | ASXX - \<Título\> |
+| Descrição dos Subsistemas | DSXX - \<Título\> |
+| Descrição das Interfaces Internas | DIIXX - \<Título\> |
+| Descrição das Interfaces Externas (Atores) | DIEXX - \<Título\> |
+| Diagrama de Casos de Uso do Subsistema | DCUSXX - \<Título\> |
+| Realização dos Casos de Uso do Subsistema | CUSXX - \<Título\> |
+| Requisitos de Software do Subsistema(SRS) | RSSXX - \<Título\> |
+| Storyboard para cada Caso de Uso | SCSXX - \<Título\> |
+| Dicionário de Dados do Subsistema | DDSXX - \<Título\> |
+| Mensagens | MXX - \<Título\> |
+| Algoritmos | AXX - \<Título\> |
+| Projeto Conceitual do BD | PCXX - \<Título\> |
+| Projeto Lógico do BD | PLXX - \<Título\> |
+| Projeto Físico do BD | PFXX - \<Título\> |
+| Definição dos Padrões de Interface | DPIXX - \<Título\> |
+| Design das Interfaces | DIXX - \<Título\> |
+| Padrões Aplicados ao Projeto com Estudo de Casos  | PAPEXX - \<Título\> |
+| Padrões de Utilização do Ambiente de Desenvolvimento | PUADXX - \<Título\> |
+| Padrões de Codificação | PCXX - \<Título\> |
+| Definições para construção de Builds | DCBXX - \<Título\> |
+| Codificação | CFXX - \<Título\> |
 
 ## Localização dos Artefatos
 
@@ -130,8 +158,8 @@ https://impacta-es13-gcm-grupo04.github.io/
 | :-------------  | :-------------  | :-------------  |
 | Eclipse | Neon | Código Fonte |
 | Enterprise Architect | 12.1 | Diagramas, Modelo de Dados |
-| Git | 2.9.3 | Todos artefatos visionáveis |
-| Oracle Database | 12c | Bando de Dados |
+| Git | 2.9.3 | Todos artefatos versionaveis |
+| Oracle Database | 12c | Banco de Dados |
 
 ## Ambiente de Desenvolvimento
 | Ferramenta | Versão |
